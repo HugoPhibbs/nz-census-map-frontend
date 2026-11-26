@@ -1,3 +1,5 @@
+Do not add any code without me asking explicitly
+
 <!-- BEGIN:nextjs-agent-rules -->
 
 # This is NOT the Next.js you know
